@@ -6,5 +6,7 @@ https://en.wikipedia.org/wiki/Mersenne_prime
 
 There are only 50 known mersenne prime numbers in existence.
 
+Start by identifying prime numbers, and determine whether the mersenne prime based upon that number is also a prime number.
+
 20180824
 Vince
